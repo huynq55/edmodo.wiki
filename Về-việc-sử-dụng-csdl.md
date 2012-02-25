@@ -1,0 +1,1 @@
+Như đã thống nhất từ trước, nhóm chúng ta sẽ dùng mysql. Tên csdl sẽ là: libdb. Mật khẩu truy cập csdl của mỗi người là khác nhau, vì vậy khi clone code về máy, chúng ta cần thay đổi mật khẩu trong file settings.py để code trên máy mình.
